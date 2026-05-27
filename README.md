@@ -109,7 +109,4 @@ Customer inquiry data is successfully stored inside MySQL database.
 
 # 👨‍💻 Author
 
-Virendra Singh Jadon
-
-LinkedIn:
-www.linkedin.com/in/virendra-singh-jadon-3aa296258
+Harsh Pancholi

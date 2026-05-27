@@ -17,7 +17,7 @@ function App() {
     e.preventDefault()
 
     try {
-      await axios.post('http://18.208.114.209:5000/api/inquiry', form)
+      await axios.post('http://18.226.62.196:5000/api/inquiry', form)
       alert('Inquiry Submitted Successfully')
 
       setForm({
